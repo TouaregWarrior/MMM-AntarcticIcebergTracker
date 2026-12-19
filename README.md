@@ -1,6 +1,6 @@
 # MMM-AntarcticIcebergTracker
 
-A [MagicMirror²](https://magicmirror.builders/) module by TouaregWarrior that follows named Antarctic icebergs using the [US National Ice Center CSV](https://usicecenter.gov/Products/AntarcIcebergs).
+A [MagicMirror²](https://magicmirror.builders/) module by TouaregWarrior that tracks Antarctica’s largest monitored icebergs using US National Ice Center data. Features rotating iceberg profiles, a polar map, dimensions, surface area, geographical coordinates, drift direction, estimated speed, historical area changes and size comparisons with familiar geographical locations.
 
 ## Example
 
