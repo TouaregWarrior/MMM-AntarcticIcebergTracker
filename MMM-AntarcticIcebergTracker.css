@@ -1,0 +1,23 @@
+.ibt {max-width:100%;text-align:left;font:300 18px/1.4 "Roboto Condensed","Arial",sans-serif;color:#ccc}
+.ibt header,.ibt-foot,.ibt-body,.ibt-name {display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ibt header {font:400 15px/1.5 "Roboto Condensed",sans-serif;text-transform:uppercase;color:#eee;border-bottom:1px solid #666;padding:0 0 4px;margin:0 0 8px}
+.ibt header span,.ibt-foot {color:#aaa;font-size:15px}
+.ibt-info {flex:1}
+.ibt-name {font-size:26px;color:white;font-weight:400;margin-bottom:3px}
+.ibt-name span {font-size:21px;font-weight:300}
+.ibt-map {width:29%;max-width:138px}
+.ibt-map svg {display:block;width:100%}
+.ibt-blue {color:#87d7ed;font-size:17px}
+.ibt-foot {border-top:1px solid #333;padding-top:5px}
+.ibt-warning {color:#ffca77;font-size:15px}
+.ibt header {justify-content:flex-start}
+.ibt header .ibt-count {margin-left:auto}
+.ibt-detail {display:flex;align-items:center;gap:7px}
+.ibt-detail svg {width:16px;height:16px;stroke:#adbdc5;fill:none;stroke-width:1.8;stroke-linejoin:round}
+.ibt-stats {display:grid;grid-template-columns:repeat(3,1fr);margin:9px 0 8px;text-align:center;font-size:16px;color:#eee;line-height:1.35}
+.ibt-stats > div + div {border-left:1px solid #333}
+.ibt-label {font-size:14px;color:#aaa}
+.ibt-empty {color:#888}
+.ibt-up {color:#78d397}
+.ibt-down {color:#ff8585}
+.ibt-needle {display:inline-block;width:12px;height:12px;margin-right:5px;background:currentColor;clip-path:polygon(50% 0,100% 50%,88% 62%,58% 32%,58% 100%,42% 100%,42% 32%,12% 62%,0 50%)}

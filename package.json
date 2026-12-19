@@ -1,0 +1,29 @@
+{
+  "name": "mmm-antarcticicebergtracker",
+  "version": "1.0.0",
+  "private": false,
+  "description": "A MagicMirror² module that maps Antarctic icebergs and compares US National Ice Center reports to show drift direction, estimated speed and changes in surface area.",
+  "author": "TouaregWarrior",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TouaregWarrior/MMM-AntarcticIcebergTracker.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TouaregWarrior/MMM-AntarcticIcebergTracker/issues"
+  },
+  "homepage": "https://github.com/TouaregWarrior/MMM-AntarcticIcebergTracker#readme",
+  "keywords": [
+    "icebergs",
+    "antarctica",
+    "usnic",
+    "drift"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {}
+}
