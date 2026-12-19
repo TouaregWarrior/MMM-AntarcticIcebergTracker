@@ -93,7 +93,7 @@ colourAreaChange | true | Green for growth, red for loss and neutral for no chan
 comparisonName | Isle of Wight | Label for the comparison area
 comparisonKm2 | 380 | Approximate reference area in km², 0 hides comparison
 
-The bundled [11 December](https://usicecenter.gov/File/DownloadArchive?prd=13412112026) and [18 December](https://usicecenter.gov/File/DownloadArchive?prd=13412182026) 2026 USNIC reports supply initial history on installation and upgrade. For newer reports the module searches the preceding 28 days for the latest archived CSV. If unavailable, it uses local observations and retries at the next check. A zero means no measured change at the displayed precision. Failed checks show a warning. Two different USNIC update dates for the same ID are needed. Repeat checks preserve the earlier date. The module compares the two latest reports it has collected, which may skip intervening publications. Drift is straight-line great-circle displacement with initial compass bearing and average km/day. Grey dashes indicate missing history. The drift arrow shows compass direction and the day count gives the observation interval. The signed km² figure is the change in reported area. Position rounding and revised measurements affect estimates. New fragments appear under their own IDs. Missing IDs drop off the display without assuming they melted.
+2026 USNIC reports supply initial history on installation and upgrade. For newer reports the module searches the preceding 28 days for the latest archived CSV. If unavailable, it uses local observations and retries at the next check. A zero means no measured change at the displayed precision. Failed checks show a warning. Two different USNIC update dates for the same ID are needed. Repeat checks preserve the earlier date. The module compares the two latest reports it has collected, which may skip intervening publications. Drift is straight-line great-circle displacement with initial compass bearing and average km/day. Grey dashes indicate missing history. The drift arrow shows compass direction and the day count gives the observation interval. The signed km² figure is the change in reported area. Position rounding and revised measurements affect estimates. New fragments appear under their own IDs. Missing IDs drop off the display without assuming they melted.
 
 ## Notifications
 
@@ -113,4 +113,8 @@ All my MagicMirror modules are developed and maintained in my spare time.
 
 ## License
 
-[MIT](LICENSE.md) · [Changelog](CHANGELOG.md)
+[MIT](LICENSE.md) 
+
+## Changelog
+
+[Changelog](CHANGELOG.md)
