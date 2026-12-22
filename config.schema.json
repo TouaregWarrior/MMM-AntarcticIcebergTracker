@@ -1,0 +1,73 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MMM-AntarcticIcebergTracker",
+  "description": "Configuration options for MMM-AntarcticIcebergTracker.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "width": {
+      "type": "string",
+      "default": "450px",
+      "description": "CSS width of the module."
+    },
+    "title": {
+      "type": "string",
+      "default": "Antarctic icebergs",
+      "description": "Title displayed in the module header."
+    },
+    "showUpdateTime": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show the last check time in the header."
+    },
+    "rotationInterval": {
+      "type": "integer",
+      "default": 15000,
+      "description": "Time between iceberg profiles in milliseconds.",
+      "minimum": 3000
+    },
+    "updateInterval": {
+      "type": "integer",
+      "default": 21600000,
+      "description": "Data refresh interval in milliseconds.",
+      "minimum": 3600000
+    },
+    "maxIcebergs": {
+      "type": "integer",
+      "default": 10,
+      "description": "Maximum iceberg profiles to display; zero displays all.",
+      "minimum": 0
+    },
+    "sortBy": {
+      "type": "string",
+      "default": "area",
+      "description": "Sort profiles by area, distance moved or speed.",
+      "enum": [
+        "area",
+        "movement",
+        "speed"
+      ]
+    },
+    "showMap": {
+      "type": "boolean",
+      "default": true,
+      "description": "Show the Antarctic location map."
+    },
+    "colourAreaChange": {
+      "type": "boolean",
+      "default": true,
+      "description": "Colour-code changes in iceberg area."
+    },
+    "comparisonName": {
+      "type": "string",
+      "default": "Isle of Wight",
+      "description": "Name of the reference area."
+    },
+    "comparisonKm2": {
+      "type": "number",
+      "default": 380,
+      "description": "Reference area in square kilometres; zero disables comparison.",
+      "minimum": 0
+    }
+  }
+}
